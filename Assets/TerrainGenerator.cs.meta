@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4d716243dd9c94fe4867d271feb6effe
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - dirtPrefab: {fileID: 5122439534845519546, guid: 0df88cd93c8f840508c2fc155f16e518, type: 3}
+  - stonePrefab: {fileID: 5122439534845519546, guid: c983322b6d32941c184dce181f76ecb7, type: 3}
+  - bedrockPrefab: {fileID: 5122439534845519546, guid: a1dc9a1be879940f28e7666db4d4091f, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
